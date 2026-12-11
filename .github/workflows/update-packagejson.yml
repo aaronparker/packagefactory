@@ -23,7 +23,7 @@ jobs:
 
       - name: Install and cache PowerShell modules
         id: psmodulecache
-        uses: potatoqualitee/psmodulecache@v6.3
+        uses: potatoqualitee/psmodulecache@v6.4
         with:
           modules-to-cache: "Evergreen::, VcRedist::"
           updatable: true
